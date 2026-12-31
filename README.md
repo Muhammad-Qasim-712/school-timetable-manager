@@ -75,6 +75,9 @@ Never publish that file.**
 ```powershell
 .venv\Scripts\python.exe -m pytest -q
 ```
+## How it was built
+
+I wrote the requirements and specifications, and built the app with Claude Code.
 
 ## Documents
 
