@@ -1,0 +1,631 @@
+class_section,day,period,teacher,subject,slot_type
+1,1,1,Hiba,English,regular
+1,1,2,Osman,Islamiat,regular
+1,1,3,Basil,Maths,regular
+1,1,4,Tania,Tables,tukra
+1,1,5,Yumna,Urdu,regular
+1,1,6,Osman,Nazra,tukra
+1,1,7,Vania,General Knowledge,regular
+1,2,1,Hiba,English,regular
+1,2,2,Osman,Islamiat,regular
+1,2,3,Basil,Maths,regular
+1,2,4,Tania,Tables,tukra
+1,2,5,Yumna,Urdu,regular
+1,2,6,Osman,Nazra,tukra
+1,2,7,Vania,General Knowledge,regular
+1,3,1,Hiba,English,regular
+1,3,2,Osman,Islamiat,regular
+1,3,3,Basil,Maths,regular
+1,3,4,Vania,English,tukra
+1,3,5,Yumna,Urdu,regular
+1,3,6,Osman,Nazra,tukra
+1,3,7,Vania,General Knowledge,regular
+1,4,1,Hiba,English,regular
+1,4,2,Osman,Islamiat,regular
+1,4,3,Basil,Maths,regular
+1,4,4,Vania,English,tukra
+1,4,5,Yumna,Urdu,regular
+1,4,6,Wasay,PT,tukra
+1,4,7,Vania,General Knowledge,regular
+1,5,1,Hiba,English,regular
+1,5,2,Osman,Islamiat,regular
+1,5,3,Basil,Maths,regular
+1,5,4,Vania,English,tukra
+1,5,5,Yumna,Urdu,regular
+1,5,6,Wasay,PT,tukra
+1,5,7,Vania,General Knowledge,regular
+2A,1,1,Danial,Maths,regular
+2A,1,2,Areej,Nazra,tukra
+2A,1,3,Yumna,Tables,tukra
+2A,1,4,Laila,Urdu,regular
+2A,1,5,Alina,English,regular
+2A,1,6,Areej,General Knowledge,regular
+2A,1,7,Umar,Islamiat,regular
+2A,2,1,Danial,Maths,regular
+2A,2,2,Areej,Nazra,tukra
+2A,2,3,Yumna,Tables,tukra
+2A,2,4,Laila,Urdu,regular
+2A,2,5,Alina,English,regular
+2A,2,6,Areej,General Knowledge,regular
+2A,2,7,Umar,Islamiat,regular
+2A,3,1,Danial,Maths,regular
+2A,3,2,Areej,Nazra,tukra
+2A,3,3,Hiba,English,tukra
+2A,3,4,Laila,Urdu,regular
+2A,3,5,Alina,English,regular
+2A,3,6,Areej,General Knowledge,regular
+2A,3,7,Umar,Islamiat,regular
+2A,4,1,Danial,Maths,regular
+2A,4,2,Wasay,PT,tukra
+2A,4,3,Hiba,English,tukra
+2A,4,4,Laila,Urdu,regular
+2A,4,5,Alina,English,regular
+2A,4,6,Areej,General Knowledge,regular
+2A,4,7,Umar,Islamiat,regular
+2A,5,1,Danial,Maths,regular
+2A,5,2,Wasay,PT,tukra
+2A,5,3,Hiba,English,tukra
+2A,5,4,Laila,Urdu,regular
+2A,5,5,Alina,English,regular
+2A,5,6,Areej,General Knowledge,regular
+2A,5,7,Umar,Islamiat,regular
+2B,1,1,Areej,General Knowledge,regular
+2B,1,2,Alina,English,regular
+2B,1,3,Areej,Nazra,tukra
+2B,1,4,Nashit,Urdu,regular
+2B,1,5,Tania,Tables,tukra
+2B,1,6,Sofia,Islamiat,regular
+2B,1,7,Tania,Maths,regular
+2B,2,1,Areej,General Knowledge,regular
+2B,2,2,Alina,English,regular
+2B,2,3,Areej,Nazra,tukra
+2B,2,4,Nashit,Urdu,regular
+2B,2,5,Tania,Tables,tukra
+2B,2,6,Sofia,Islamiat,regular
+2B,2,7,Tania,Maths,regular
+2B,3,1,Areej,General Knowledge,regular
+2B,3,2,Alina,English,regular
+2B,3,3,Areej,Nazra,tukra
+2B,3,4,Nashit,Urdu,regular
+2B,3,5,Zayn,English,tukra
+2B,3,6,Sofia,Islamiat,regular
+2B,3,7,Tania,Maths,regular
+2B,4,1,Areej,General Knowledge,regular
+2B,4,2,Alina,English,regular
+2B,4,3,Wasay,PT,tukra
+2B,4,4,Nashit,Urdu,regular
+2B,4,5,Zayn,English,tukra
+2B,4,6,Sofia,Islamiat,regular
+2B,4,7,Tania,Maths,regular
+2B,5,1,Areej,General Knowledge,regular
+2B,5,2,Alina,English,regular
+2B,5,3,Wasay,PT,tukra
+2B,5,4,Nashit,Urdu,regular
+2B,5,5,Zayn,English,tukra
+2B,5,6,Sofia,Islamiat,regular
+2B,5,7,Tania,Maths,regular
+3A,1,1,Vania,General Knowledge,regular
+3A,1,2,Vania,English,regular
+3A,1,3,Tania,Maths,regular
+3A,1,4,Ghalib,Urdu,regular
+3A,1,5,Areej,Nazra,tukra
+3A,1,6,Yumna,Tables,tukra
+3A,1,7,Zayn,Islamiat,regular
+3A,2,1,Vania,General Knowledge,regular
+3A,2,2,Vania,English,regular
+3A,2,3,Tania,Maths,regular
+3A,2,4,Ghalib,Urdu,regular
+3A,2,5,Areej,Nazra,tukra
+3A,2,6,Yumna,Tables,tukra
+3A,2,7,Zayn,Islamiat,regular
+3A,3,1,Vania,General Knowledge,regular
+3A,3,2,Vania,English,regular
+3A,3,3,Tania,Maths,regular
+3A,3,4,Ghalib,Urdu,regular
+3A,3,5,Areej,Nazra,tukra
+3A,3,6,Kiran,English,tukra
+3A,3,7,Zayn,Islamiat,regular
+3A,4,1,Vania,General Knowledge,regular
+3A,4,2,Vania,English,regular
+3A,4,3,Tania,Maths,regular
+3A,4,4,Ghalib,Urdu,regular
+3A,4,5,Wasay,PT,tukra
+3A,4,6,Kiran,English,tukra
+3A,4,7,Zayn,Islamiat,regular
+3A,5,1,Vania,General Knowledge,regular
+3A,5,2,Vania,English,regular
+3A,5,3,Tania,Maths,regular
+3A,5,4,Ghalib,Urdu,regular
+3A,5,5,Wasay,PT,tukra
+3A,5,6,Kiran,English,tukra
+3A,5,7,Zayn,Islamiat,regular
+4A,1,1,Moiz,Maths,regular
+4A,1,2,Kiran,English,regular
+4A,1,3,Umar,Islamiat,regular
+4A,1,4,Farah,General Science,regular
+4A,1,5,Sofia,Urdu,regular
+4A,1,6,Wasay,PT,tukra
+4A,1,7,Alina,Social Studies,regular
+4A,2,1,Moiz,Maths,regular
+4A,2,2,Kiran,English,regular
+4A,2,3,Umar,Islamiat,regular
+4A,2,4,Farah,General Science,regular
+4A,2,5,Sofia,Urdu,regular
+4A,2,6,Wasay,PT,tukra
+4A,2,7,Alina,Social Studies,regular
+4A,3,1,Moiz,Maths,regular
+4A,3,2,Kiran,English,regular
+4A,3,3,Umar,Islamiat,regular
+4A,3,4,Farah,General Science,regular
+4A,3,5,Sofia,Urdu,regular
+4A,3,6,Laila,Urdu,tukra
+4A,3,7,Alina,Social Studies,regular
+4A,4,1,Moiz,Maths,regular
+4A,4,2,Kiran,English,regular
+4A,4,3,Umar,Islamiat,regular
+4A,4,4,Farah,General Science,regular
+4A,4,5,Sofia,Urdu,regular
+4A,4,6,Laila,Urdu,tukra
+4A,4,7,Alina,Social Studies,regular
+4A,5,1,Moiz,Maths,regular
+4A,5,2,Kiran,English,regular
+4A,5,3,Umar,Islamiat,regular
+4A,5,4,Farah,General Science,regular
+4A,5,5,Sofia,Urdu,regular
+4A,5,6,Laila,Urdu,tukra
+4A,5,7,Alina,Social Studies,regular
+4B,1,1,Sofia,Islamiat,regular
+4B,1,2,Yumna,Maths,regular
+4B,1,3,Idris,Social Studies,regular
+4B,1,4,Zayn,Urdu,regular
+4B,1,5,Wasay,PT,tukra
+4B,1,6,Hiba,English,regular
+4B,1,7,Parisa,General Science,regular
+4B,2,1,Sofia,Islamiat,regular
+4B,2,2,Yumna,Maths,regular
+4B,2,3,Idris,Social Studies,regular
+4B,2,4,Zayn,Urdu,regular
+4B,2,5,Wasay,PT,tukra
+4B,2,6,Hiba,English,regular
+4B,2,7,Parisa,General Science,regular
+4B,3,1,Sofia,Islamiat,regular
+4B,3,2,Yumna,Maths,regular
+4B,3,3,Idris,Social Studies,regular
+4B,3,4,Zayn,Urdu,regular
+4B,3,5,Tania,Maths,tukra
+4B,3,6,Hiba,English,regular
+4B,3,7,Parisa,General Science,regular
+4B,4,1,Sofia,Islamiat,regular
+4B,4,2,Yumna,Maths,regular
+4B,4,3,Idris,Social Studies,regular
+4B,4,4,Zayn,Urdu,regular
+4B,4,5,Tania,Maths,tukra
+4B,4,6,Hiba,English,regular
+4B,4,7,Parisa,General Science,regular
+4B,5,1,Sofia,Islamiat,regular
+4B,5,2,Yumna,Maths,regular
+4B,5,3,Idris,Social Studies,regular
+4B,5,4,Zayn,Urdu,regular
+4B,5,5,Tania,Maths,tukra
+4B,5,6,Hiba,English,regular
+4B,5,7,Parisa,General Science,regular
+5A,1,1,Nashit,Social Studies,regular
+5A,1,2,Ghalib,Urdu,regular
+5A,1,3,Kiran,English,regular
+5A,1,4,Wasay,PT,tukra
+5A,1,5,Osman,Islamiat,regular
+5A,1,6,Danial,Maths,regular
+5A,1,7,Areej,General Science,regular
+5A,2,1,Nashit,Social Studies,regular
+5A,2,2,Ghalib,Urdu,regular
+5A,2,3,Kiran,English,regular
+5A,2,4,Wasay,PT,tukra
+5A,2,5,Osman,Islamiat,regular
+5A,2,6,Danial,Maths,regular
+5A,2,7,Areej,General Science,regular
+5A,3,1,Nashit,Social Studies,regular
+5A,3,2,Ghalib,Urdu,regular
+5A,3,3,Kiran,English,regular
+5A,3,4,Umar,Urdu,tukra
+5A,3,5,Osman,Islamiat,regular
+5A,3,6,Danial,Maths,regular
+5A,3,7,Areej,General Science,regular
+5A,4,1,Nashit,Social Studies,regular
+5A,4,2,Ghalib,Urdu,regular
+5A,4,3,Kiran,English,regular
+5A,4,4,Umar,Urdu,tukra
+5A,4,5,Osman,Islamiat,regular
+5A,4,6,Danial,Maths,regular
+5A,4,7,Areej,General Science,regular
+5A,5,1,Nashit,Social Studies,regular
+5A,5,2,Ghalib,Urdu,regular
+5A,5,3,Kiran,English,regular
+5A,5,4,Umar,Urdu,tukra
+5A,5,5,Osman,Islamiat,regular
+5A,5,6,Danial,Maths,regular
+5A,5,7,Areej,General Science,regular
+5B,1,1,Ghalib,Urdu,regular
+5B,1,2,Ruhi,English,regular
+5B,1,3,Wasay,PT,tukra
+5B,1,4,Parisa,General Science,regular
+5B,1,5,Danial,Maths,regular
+5B,1,6,Idris,Social Studies,regular
+5B,1,7,Osman,Islamiat,regular
+5B,2,1,Ghalib,Urdu,regular
+5B,2,2,Ruhi,English,regular
+5B,2,3,Wasay,PT,tukra
+5B,2,4,Parisa,General Science,regular
+5B,2,5,Danial,Maths,regular
+5B,2,6,Idris,Social Studies,regular
+5B,2,7,Osman,Islamiat,regular
+5B,3,1,Ghalib,Urdu,regular
+5B,3,2,Ruhi,English,regular
+5B,3,3,Yumna,Maths,tukra
+5B,3,4,Parisa,General Science,regular
+5B,3,5,Danial,Maths,regular
+5B,3,6,Idris,Social Studies,regular
+5B,3,7,Osman,Islamiat,regular
+5B,4,1,Ghalib,Urdu,regular
+5B,4,2,Ruhi,English,regular
+5B,4,3,Yumna,Maths,tukra
+5B,4,4,Parisa,General Science,regular
+5B,4,5,Danial,Maths,regular
+5B,4,6,Idris,Social Studies,regular
+5B,4,7,Osman,Islamiat,regular
+5B,5,1,Ghalib,Urdu,regular
+5B,5,2,Ruhi,English,regular
+5B,5,3,Yumna,Maths,tukra
+5B,5,4,Parisa,General Science,regular
+5B,5,5,Danial,Maths,regular
+5B,5,6,Idris,Social Studies,regular
+5B,5,7,Osman,Islamiat,regular
+6A,1,1,Osman,Islamiat,regular
+6A,1,2,Parisa,General Science,regular
+6A,1,3,Ruhi,English,regular
+6A,1,4,Idris,Social Studies,regular
+6A,1,5,Qadir,Computer,regular
+6A,1,6,Nashit,Urdu,regular
+6A,1,7,Yumna,Maths,regular
+6A,2,1,Osman,Islamiat,regular
+6A,2,2,Parisa,General Science,regular
+6A,2,3,Ruhi,English,regular
+6A,2,4,Idris,Social Studies,regular
+6A,2,5,Qadir,Computer,regular
+6A,2,6,Nashit,Urdu,regular
+6A,2,7,Yumna,Maths,regular
+6A,3,1,Osman,Islamiat,regular
+6A,3,2,Parisa,General Science,regular
+6A,3,3,Ruhi,English,regular
+6A,3,4,Idris,Social Studies,regular
+6A,3,5,Qadir,Computer,regular
+6A,3,6,Nashit,Urdu,regular
+6A,3,7,Yumna,Maths,regular
+6A,4,1,Osman,Islamiat,regular
+6A,4,2,Parisa,General Science,regular
+6A,4,3,Ruhi,English,regular
+6A,4,4,Idris,Social Studies,regular
+6A,4,5,Qadir,Computer,regular
+6A,4,6,Nashit,Urdu,regular
+6A,4,7,Yumna,Maths,regular
+6A,5,1,Osman,Islamiat,regular
+6A,5,2,Parisa,General Science,regular
+6A,5,3,Ruhi,English,regular
+6A,5,4,Idris,Social Studies,regular
+6A,5,5,Qadir,Computer,regular
+6A,5,6,Nashit,Urdu,regular
+6A,5,7,Yumna,Maths,regular
+6B,1,1,Farah,General Science,regular
+6B,1,2,Laila,Urdu,regular
+6B,1,3,Jamal,Islamiat,regular
+6B,1,4,Qadir,Computer,regular
+6B,1,5,Hiba,English,regular
+6B,1,6,Alina,Social Studies,regular
+6B,1,7,Moiz,Maths,regular
+6B,2,1,Farah,General Science,regular
+6B,2,2,Laila,Urdu,regular
+6B,2,3,Jamal,Islamiat,regular
+6B,2,4,Qadir,Computer,regular
+6B,2,5,Hiba,English,regular
+6B,2,6,Alina,Social Studies,regular
+6B,2,7,Moiz,Maths,regular
+6B,3,1,Farah,General Science,regular
+6B,3,2,Laila,Urdu,regular
+6B,3,3,Jamal,Islamiat,regular
+6B,3,4,Qadir,Computer,regular
+6B,3,5,Hiba,English,regular
+6B,3,6,Alina,Social Studies,regular
+6B,3,7,Moiz,Maths,regular
+6B,4,1,Farah,General Science,regular
+6B,4,2,Laila,Urdu,regular
+6B,4,3,Jamal,Islamiat,regular
+6B,4,4,Qadir,Computer,regular
+6B,4,5,Hiba,English,regular
+6B,4,6,Alina,Social Studies,regular
+6B,4,7,Moiz,Maths,regular
+6B,5,1,Farah,General Science,regular
+6B,5,2,Laila,Urdu,regular
+6B,5,3,Jamal,Islamiat,regular
+6B,5,4,Qadir,Computer,regular
+6B,5,5,Hiba,English,regular
+6B,5,6,Alina,Social Studies,regular
+6B,5,7,Moiz,Maths,regular
+7A,1,1,Parisa,General Science,regular
+7A,1,2,Emran,Computer,regular
+7A,1,3,Moiz,Maths,regular
+7A,1,4,Ruhi,English,regular
+7A,1,5,Umar,Urdu,regular
+7A,1,6,Zayn,Islamiat,regular
+7A,1,7,Wasay,Social Studies,regular
+7A,2,1,Parisa,General Science,regular
+7A,2,2,Emran,Computer,regular
+7A,2,3,Moiz,Maths,regular
+7A,2,4,Ruhi,English,regular
+7A,2,5,Umar,Urdu,regular
+7A,2,6,Zayn,Islamiat,regular
+7A,2,7,Wasay,Social Studies,regular
+7A,3,1,Parisa,General Science,regular
+7A,3,2,Emran,Computer,regular
+7A,3,3,Moiz,Maths,regular
+7A,3,4,Ruhi,English,regular
+7A,3,5,Umar,Urdu,regular
+7A,3,6,Zayn,Islamiat,regular
+7A,3,7,Wasay,Social Studies,regular
+7A,4,1,Parisa,General Science,regular
+7A,4,2,Emran,Computer,regular
+7A,4,3,Moiz,Maths,regular
+7A,4,4,Ruhi,English,regular
+7A,4,5,Umar,Urdu,regular
+7A,4,6,Zayn,Islamiat,regular
+7A,4,7,Wasay,Social Studies,regular
+7A,5,1,Parisa,General Science,regular
+7A,5,2,Emran,Computer,regular
+7A,5,3,Moiz,Maths,regular
+7A,5,4,Ruhi,English,regular
+7A,5,5,Umar,Urdu,regular
+7A,5,6,Zayn,Islamiat,regular
+7A,5,7,Wasay,Social Studies,regular
+7B,1,1,Umar,Urdu,regular
+7B,1,2,Celia,General Science,regular
+7B,1,3,Osman,Islamiat,regular
+7B,1,4,Emran,Computer,regular
+7B,1,5,Ruhi,English,regular
+7B,1,6,Moiz,Maths,regular
+7B,1,7,Nashit,Social Studies,regular
+7B,2,1,Umar,Urdu,regular
+7B,2,2,Celia,General Science,regular
+7B,2,3,Osman,Islamiat,regular
+7B,2,4,Emran,Computer,regular
+7B,2,5,Ruhi,English,regular
+7B,2,6,Moiz,Maths,regular
+7B,2,7,Nashit,Social Studies,regular
+7B,3,1,Umar,Urdu,regular
+7B,3,2,Celia,General Science,regular
+7B,3,3,Osman,Islamiat,regular
+7B,3,4,Emran,Computer,regular
+7B,3,5,Ruhi,English,regular
+7B,3,6,Moiz,Maths,regular
+7B,3,7,Nashit,Social Studies,regular
+7B,4,1,Umar,Urdu,regular
+7B,4,2,Celia,General Science,regular
+7B,4,3,Osman,Islamiat,regular
+7B,4,4,Emran,Computer,regular
+7B,4,5,Ruhi,English,regular
+7B,4,6,Moiz,Maths,regular
+7B,4,7,Nashit,Social Studies,regular
+7B,5,1,Umar,Urdu,regular
+7B,5,2,Celia,General Science,regular
+7B,5,3,Osman,Islamiat,regular
+7B,5,4,Emran,Computer,regular
+7B,5,5,Ruhi,English,regular
+7B,5,6,Moiz,Maths,regular
+7B,5,7,Nashit,Social Studies,regular
+8A,1,1,Alina,Social Studies,regular
+8A,1,2,Qadir,Computer,regular
+8A,1,3,Laila,Urdu,regular
+8A,1,4,Danial,Maths,regular
+8A,1,5,Vania,English,regular
+8A,1,6,Jamal,Islamiat,regular
+8A,1,7,Farah,General Science,regular
+8A,2,1,Alina,Social Studies,regular
+8A,2,2,Qadir,Computer,regular
+8A,2,3,Laila,Urdu,regular
+8A,2,4,Danial,Maths,regular
+8A,2,5,Vania,English,regular
+8A,2,6,Jamal,Islamiat,regular
+8A,2,7,Farah,General Science,regular
+8A,3,1,Alina,Social Studies,regular
+8A,3,2,Qadir,Computer,regular
+8A,3,3,Laila,Urdu,regular
+8A,3,4,Danial,Maths,regular
+8A,3,5,Vania,English,regular
+8A,3,6,Jamal,Islamiat,regular
+8A,3,7,Farah,General Science,regular
+8A,4,1,Alina,Social Studies,regular
+8A,4,2,Qadir,Computer,regular
+8A,4,3,Laila,Urdu,regular
+8A,4,4,Danial,Maths,regular
+8A,4,5,Vania,English,regular
+8A,4,6,Jamal,Islamiat,regular
+8A,4,7,Farah,General Science,regular
+8A,5,1,Alina,Social Studies,regular
+8A,5,2,Qadir,Computer,regular
+8A,5,3,Laila,Urdu,regular
+8A,5,4,Danial,Maths,regular
+8A,5,5,Vania,English,regular
+8A,5,6,Jamal,Islamiat,regular
+8A,5,7,Farah,General Science,regular
+8B,1,1,Emran,Computer,regular
+8B,1,2,Jamal,Islamiat,regular
+8B,1,3,Nashit,Social Studies,regular
+8B,1,4,Sofia,Urdu,regular
+8B,1,5,Kiran,English,regular
+8B,1,6,Parisa,General Science,regular
+8B,1,7,Emran,Maths,regular
+8B,2,1,Emran,Computer,regular
+8B,2,2,Jamal,Islamiat,regular
+8B,2,3,Nashit,Social Studies,regular
+8B,2,4,Sofia,Urdu,regular
+8B,2,5,Kiran,English,regular
+8B,2,6,Parisa,General Science,regular
+8B,2,7,Emran,Maths,regular
+8B,3,1,Emran,Computer,regular
+8B,3,2,Jamal,Islamiat,regular
+8B,3,3,Nashit,Social Studies,regular
+8B,3,4,Sofia,Urdu,regular
+8B,3,5,Kiran,English,regular
+8B,3,6,Parisa,General Science,regular
+8B,3,7,Emran,Maths,regular
+8B,4,1,Emran,Computer,regular
+8B,4,2,Jamal,Islamiat,regular
+8B,4,3,Nashit,Social Studies,regular
+8B,4,4,Sofia,Urdu,regular
+8B,4,5,Kiran,English,regular
+8B,4,6,Parisa,General Science,regular
+8B,4,7,Emran,Maths,regular
+8B,5,1,Emran,Computer,regular
+8B,5,2,Jamal,Islamiat,regular
+8B,5,3,Nashit,Social Studies,regular
+8B,5,4,Sofia,Urdu,regular
+8B,5,5,Kiran,English,regular
+8B,5,6,Parisa,General Science,regular
+8B,5,7,Emran,Maths,regular
+9A,1,1,Ruhi,English,regular
+9A,1,2,Zayn,Urdu,regular
+9A,1,3,Celia,Chemistry,regular
+9A,1,4,Moiz,Maths,regular
+9A,1,5,Emran,Computer,regular
+9A,1,6,Umar,Islamiat,regular
+9A,1,7,Basil,Physics,regular
+9A,2,1,Ruhi,English,regular
+9A,2,2,Zayn,Urdu,regular
+9A,2,3,Celia,Chemistry,regular
+9A,2,4,Moiz,Maths,regular
+9A,2,5,Emran,Computer,regular
+9A,2,6,Umar,Islamiat,regular
+9A,2,7,Basil,Physics,regular
+9A,3,1,Ruhi,English,regular
+9A,3,2,Zayn,Urdu,regular
+9A,3,3,Celia,Chemistry,regular
+9A,3,4,Moiz,Maths,regular
+9A,3,5,Emran,Computer,regular
+9A,3,6,Umar,Islamiat,regular
+9A,3,7,Basil,Physics,regular
+9A,4,1,Ruhi,English,regular
+9A,4,2,Zayn,Urdu,regular
+9A,4,3,Celia,Chemistry,regular
+9A,4,4,Moiz,Maths,regular
+9A,4,5,Emran,Computer,regular
+9A,4,6,Umar,Islamiat,regular
+9A,4,7,Basil,Physics,regular
+9A,5,1,Ruhi,English,regular
+9A,5,2,Zayn,Urdu,regular
+9A,5,3,Celia,Chemistry,regular
+9A,5,4,Moiz,Maths,regular
+9A,5,5,Emran,Computer,regular
+9A,5,6,Umar,Islamiat,regular
+9A,5,7,Basil,Physics,regular
+9B,1,1,Celia,Chemistry,regular
+9B,1,2,Basil,Physics,regular
+9B,1,3,Ghalib,Urdu,regular
+9B,1,4,Yumna,Maths,regular
+9B,1,5,Farah,Biology,regular
+9B,1,6,Vania,English,regular
+9B,1,7,Sofia,Islamiat,regular
+9B,2,1,Celia,Chemistry,regular
+9B,2,2,Basil,Physics,regular
+9B,2,3,Ghalib,Urdu,regular
+9B,2,4,Yumna,Maths,regular
+9B,2,5,Farah,Biology,regular
+9B,2,6,Vania,English,regular
+9B,2,7,Sofia,Islamiat,regular
+9B,3,1,Celia,Chemistry,regular
+9B,3,2,Basil,Physics,regular
+9B,3,3,Ghalib,Urdu,regular
+9B,3,4,Yumna,Maths,regular
+9B,3,5,Farah,Biology,regular
+9B,3,6,Vania,English,regular
+9B,3,7,Sofia,Islamiat,regular
+9B,4,1,Celia,Chemistry,regular
+9B,4,2,Basil,Physics,regular
+9B,4,3,Ghalib,Urdu,regular
+9B,4,4,Yumna,Maths,regular
+9B,4,5,Farah,Biology,regular
+9B,4,6,Vania,English,regular
+9B,4,7,Sofia,Islamiat,regular
+9B,5,1,Celia,Chemistry,regular
+9B,5,2,Basil,Physics,regular
+9B,5,3,Ghalib,Urdu,regular
+9B,5,4,Yumna,Maths,regular
+9B,5,5,Farah,Biology,regular
+9B,5,6,Vania,English,regular
+9B,5,7,Sofia,Islamiat,regular
+10A,1,1,Idris,Pakistan Studies,regular
+10A,1,2,Danial,Maths,regular
+10A,1,3,Qadir,Computer,regular
+10A,1,4,Celia,Chemistry,regular
+10A,1,5,Laila,Urdu,regular
+10A,1,6,Basil,Physics,regular
+10A,1,7,Hiba,English,regular
+10A,2,1,Idris,Pakistan Studies,regular
+10A,2,2,Danial,Maths,regular
+10A,2,3,Qadir,Computer,regular
+10A,2,4,Celia,Chemistry,regular
+10A,2,5,Laila,Urdu,regular
+10A,2,6,Basil,Physics,regular
+10A,2,7,Hiba,English,regular
+10A,3,1,Idris,Pakistan Studies,regular
+10A,3,2,Danial,Maths,regular
+10A,3,3,Qadir,Computer,regular
+10A,3,4,Celia,Chemistry,regular
+10A,3,5,Laila,Urdu,regular
+10A,3,6,Basil,Physics,regular
+10A,3,7,Hiba,English,regular
+10A,4,1,Jamal,TJQ,regular
+10A,4,2,Danial,Maths,regular
+10A,4,3,Qadir,Computer,regular
+10A,4,4,Celia,Chemistry,regular
+10A,4,5,Laila,Urdu,regular
+10A,4,6,Basil,Physics,regular
+10A,4,7,Hiba,English,regular
+10A,5,1,Jamal,TJQ,regular
+10A,5,2,Danial,Maths,regular
+10A,5,3,Qadir,Computer,regular
+10A,5,4,Celia,Chemistry,regular
+10A,5,5,Laila,Urdu,regular
+10A,5,6,Basil,Physics,regular
+10A,5,7,Hiba,English,regular
+10B,1,1,Basil,Physics,regular
+10B,1,2,Tania,Maths,regular
+10B,1,3,Farah,Biology,regular
+10B,1,4,Hiba,English,regular
+10B,1,5,Ghalib,Urdu,regular
+10B,1,6,Celia,Chemistry,regular
+10B,1,7,Idris,Pakistan Studies,regular
+10B,2,1,Basil,Physics,regular
+10B,2,2,Tania,Maths,regular
+10B,2,3,Farah,Biology,regular
+10B,2,4,Hiba,English,regular
+10B,2,5,Ghalib,Urdu,regular
+10B,2,6,Celia,Chemistry,regular
+10B,2,7,Idris,Pakistan Studies,regular
+10B,3,1,Basil,Physics,regular
+10B,3,2,Tania,Maths,regular
+10B,3,3,Farah,Biology,regular
+10B,3,4,Hiba,English,regular
+10B,3,5,Ghalib,Urdu,regular
+10B,3,6,Celia,Chemistry,regular
+10B,3,7,Idris,Pakistan Studies,regular
+10B,4,1,Basil,Physics,regular
+10B,4,2,Tania,Maths,regular
+10B,4,3,Farah,Biology,regular
+10B,4,4,Hiba,English,regular
+10B,4,5,Ghalib,Urdu,regular
+10B,4,6,Celia,Chemistry,regular
+10B,4,7,Jamal,TJQ,regular
+10B,5,1,Basil,Physics,regular
+10B,5,2,Tania,Maths,regular
+10B,5,3,Farah,Biology,regular
+10B,5,4,Hiba,English,regular
+10B,5,5,Ghalib,Urdu,regular
+10B,5,6,Celia,Chemistry,regular
+10B,5,7,Jamal,TJQ,regular
