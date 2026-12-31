@@ -3,5 +3,5 @@ openpyxl>=3.1
 pandas>=2.0
 pytest>=8.0
 pypdf>=4.0
-flet>=0.86
+flet==0.86.5
 ortools>=9.8
