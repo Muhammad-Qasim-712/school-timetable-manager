@@ -3,6 +3,10 @@
 A desktop app for building and changing a school's weekly timetable. It runs
 fully offline on one Windows PC and keeps everything in a single SQLite file.
 
+
+https://github.com/user-attachments/assets/22c11a0d-9c7e-401e-b791-bcad21653293
+
+
 Many schools keep one sheet per teacher and another per class, and the two drift
 apart. Here both views come from the same data, so they cannot disagree.
 
