@@ -5,6 +5,7 @@ fully offline on one Windows PC and keeps everything in a single SQLite file.
 
 
 https://github.com/user-attachments/assets/22c11a0d-9c7e-401e-b791-bcad21653293
+<img width="1800" height="1136" alt="1-class-editor" src="https://github.com/user-attachments/assets/44178778-f8d2-4b95-b07f-e6092000e8f3" />
 
 
 Many schools keep one sheet per teacher and another per class, and the two drift
