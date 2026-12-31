@@ -2,17 +2,15 @@
 
 A desktop app for building and changing a school's weekly timetable. It runs
 fully offline on one Windows PC and keeps everything in a single SQLite file.
-## Screenshots
-<img width="1800" height="1292" alt="3-teacher-grid" src="https://github.com/user-attachments/assets/abe948cf-476f-47a3-833f-6c7e62457b55" />
-<img width="1800" height="1292" alt="2-step-by-step-plan" src="https://github.com/user-attachments/assets/3dbfafcd-d3eb-4983-8ef1-c396172ad364" />
-
-## Run it
-https://github.com/user-attachments/assets/22c11a0d-9c7e-401e-b791-bcad21653293
-<img width="1800" height="1136" alt="1-class-editor" src="https://github.com/user-attachments/assets/44178778-f8d2-4b95-b07f-e6092000e8f3" />
-
 
 Many schools keep one sheet per teacher and another per class, and the two drift
 apart. Here both views come from the same data, so they cannot disagree.
+
+<img width="1800" height="1136" alt="Weekly timetable for one class, with 630 of 630 periods filled and no clashes" src="https://github.com/user-attachments/assets/44178778-f8d2-4b95-b07f-e6092000e8f3" />
+
+## Demo video
+
+https://github.com/user-attachments/assets/22c11a0d-9c7e-401e-b791-bcad21653293
 
 ## Features
 
@@ -26,6 +24,18 @@ apart. Here both views come from the same data, so they cannot disagree.
 - **Computer/Biology pairs, extra periods, and subjects split across the week.**
 - **Automatic generation** with Google OR-Tools (optional).
 - **Import** from CSV, and **export** to PDF, Excel and CSV in five layouts.
+
+## Screenshots
+
+**Moving a lesson: the app suggests a plan, step by step**
+
+<img width="1800" height="1292" alt="A three-step plan with the affected periods highlighted" src="https://github.com/user-attachments/assets/3dbfafcd-d3eb-4983-8ef1-c396172ad364" />
+
+**All teachers in one grid**
+
+<img width="1800" height="1292" alt="Weekly grid of all teachers" src="https://github.com/user-attachments/assets/abe948cf-476f-47a3-833f-6c7e62457b55" />
+
+All names in the video and pictures are invented.
 
 ## Run it
 
@@ -75,6 +85,7 @@ Never publish that file.**
 ```powershell
 .venv\Scripts\python.exe -m pytest -q
 ```
+
 ## How it was built
 
 I wrote the requirements and specifications, and built the app with Claude Code.
