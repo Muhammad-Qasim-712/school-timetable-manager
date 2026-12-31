@@ -2,8 +2,11 @@
 
 A desktop app for building and changing a school's weekly timetable. It runs
 fully offline on one Windows PC and keeps everything in a single SQLite file.
+## Screenshots
+<img width="1800" height="1292" alt="3-teacher-grid" src="https://github.com/user-attachments/assets/abe948cf-476f-47a3-833f-6c7e62457b55" />
+<img width="1800" height="1292" alt="2-step-by-step-plan" src="https://github.com/user-attachments/assets/3dbfafcd-d3eb-4983-8ef1-c396172ad364" />
 
-
+## Run it
 https://github.com/user-attachments/assets/22c11a0d-9c7e-401e-b791-bcad21653293
 <img width="1800" height="1136" alt="1-class-editor" src="https://github.com/user-attachments/assets/44178778-f8d2-4b95-b07f-e6092000e8f3" />
 
